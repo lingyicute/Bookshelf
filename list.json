@@ -2,7 +2,55 @@
   "books": [
     {
       "title": "她的山，她的海",
-      "authors": "扶华"
+      "authors": "扶华",
+      "dir": "她的山，她的海 - 扶华",
+      "cover": "cover.jpg",
+      "chapters": [
+        {
+          "file": "01.池塘.md",
+          "title": "池塘"
+        },
+        {
+          "file": "02.信纸.md",
+          "title": "信纸"
+        },
+        {
+          "file": "03.同桌.md",
+          "title": "同桌"
+        },
+        {
+          "file": "04.外套.md",
+          "title": "外套"
+        },
+        {
+          "file": "05.回家.md",
+          "title": "回家"
+        },
+        {
+          "file": "06.雨夜.md",
+          "title": "雨夜"
+        },
+        {
+          "file": "07.生病.md",
+          "title": "生病"
+        },
+        {
+          "file": "08.考试.md",
+          "title": "考试"
+        },
+        {
+          "file": "09.讲题.md",
+          "title": "讲题"
+        },
+        {
+          "file": "10.鞋子.md",
+          "title": "鞋子"
+        },
+        {
+          "file": "11.风帆.md",
+          "title": "风帆"
+        }
+      ]
     }
   ]
 }
